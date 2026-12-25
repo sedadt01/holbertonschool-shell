@@ -1,2 +1,2 @@
 #!/bin/bash
-sort --ignorecase list* | uniq -u
+sort | uniq -u
